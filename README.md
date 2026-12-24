@@ -12,7 +12,7 @@ User interaction is straightforward: you "push" objects into the store where the
 
 ## I. Installation
 
-Add the following in your `pom.xml`:
+The library requires Java 21+. Add the following in your `pom.xml`:
 
 ```xml
 <dependency>
@@ -193,6 +193,6 @@ public static final Key<Person> ADVANCED_KEY = Key.ofLuceneQuery(
 
 This project will require you to have the following:
 
-* Java 17+
+* Java 21+
 * Git (versioning)
 * Maven (dependency resolving, publishing and packaging) 
