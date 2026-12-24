@@ -22,6 +22,17 @@ The library requires Java 21+. Add the following in your `pom.xml`:
 </dependency>
 ```
 
+If your application has a `module-info.java`, require the `tech.illuin.polyindex` module there:
+
+```java
+module my.app
+{
+    requires tech.illuin.polyindex;
+}
+```
+
+It gives access to the Lucene types used by Lucene-based keys, and there is no package to open. If your application runs on the classpath, there is nothing to set up.
+
 ## II. Quick API Overview
 
 Simple example: exact match
