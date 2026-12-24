@@ -6,3 +6,6 @@
 .idea
 .java-version
 src/test/java/Throwaway*
+.junie
+/graphify-out
+/.claude
