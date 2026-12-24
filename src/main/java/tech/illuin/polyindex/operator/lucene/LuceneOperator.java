@@ -85,7 +85,7 @@ public class LuceneOperator<T> implements IndexOperator<T>
             Query query = luceneKey.strategy().createQuery(indexer.parser(), key);
             TopDocs top = indexer.searcher().search(query, 1);
 
-            return top.totalHits.value > 0;
+            return top.totalHits.value() > 0;
         }
         catch (ParseException | IOException e) {
             throw new LuceneIndexException(e);
